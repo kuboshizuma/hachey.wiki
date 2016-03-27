@@ -3,12 +3,12 @@
 
 ## hachey ping
 
-He respond "pong".
+He responds "pong".
 
 
 ## hachey release hachi-comi
 
-He make pull request to release branch based of master branch.
+He makes pull request to release branch based of master branch.
 
 # hachy
 
